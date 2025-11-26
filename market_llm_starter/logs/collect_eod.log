@@ -1,0 +1,26 @@
+Saved 13530 rows to data\ohlcv.parquet
+Saved 13530 rows to data\ohlcv.parquet
+Saved 13535 rows to data\ohlcv.parquet
+Saved 13540 rows to data\ohlcv.parquet
+Saved 13545 rows to data\ohlcv.parquet
+Saved 13550 rows to data\ohlcv.parquet
+Saved 13555 rows to data\ohlcv.parquet
+Saved 13580 rows to data\ohlcv.parquet
+Saved 13595 rows to data\ohlcv.parquet
+Saved 13615 rows to data\ohlcv.parquet
+Saved 13620 rows to data\ohlcv.parquet
+Saved 13625 rows to data\ohlcv.parquet
+Saved 13655 rows to data\ohlcv.parquet
+Saved 13675 rows to data\ohlcv.parquet
+^CSaved 13690 rows to data\ohlcv.parquet
+Saved dataset data\train.parquet rows= 13190
+Saved artifacts\model_gb.pkl CV AUC= 0.5204722338987183 features saved to artifacts\features.json
+Saved 13695 rows to data\ohlcv.parquet
+Saved dataset data\train.parquet rows= 13195
+Saved artifacts\model_gb.pkl CV AUC= 0.5222538697560132 features saved to artifacts\features.json
+Saved 13705 rows to data\ohlcv.parquet
+Saved dataset data\train.parquet rows= 13205
+Saved artifacts\model_gb.pkl CV AUC= 0.5301859144194825 features saved to artifacts\features.json
+Saved 13710 rows to data\ohlcv.parquet
+Saved dataset data\train.parquet rows= 13210
+Saved artifacts\model_gb.pkl CV AUC= 0.5285978746280781 features saved to artifacts\features.json

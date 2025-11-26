@@ -1,0 +1,11 @@
+pandas>=2.2.0
+numpy>=1.25
+yfinance>=0.2.40
+matplotlib>=3.8
+scipy>=1.11
+alpaca-py>=0.23.0
+yfinance>=0.2.66
+websockets>=13.0
+urllib3>=2.2.0
+requests>=2.31.0
+python-dotenv>=1.0.0

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\market_llm_starter\src\main_paper.py", line 10, in <module>
+    from .order_utils import submit_safe, send_alert, log_line
+  File "D:\market_llm_starter\src\order_utils.py", line 12, in <module>
+    client = TradingClient(cfg.alpaca_key, cfg.alpaca_secret, paper=cfg.use_paper)
+                           ^^^^^^^^^^^^^^
+AttributeError: 'Config' object has no attribute 'alpaca_key'
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\market_llm_starter\src\main_paper.py", line 10, in <module>
+    from .order_utils import submit_safe, send_alert, log_line
+  File "D:\market_llm_starter\src\order_utils.py", line 12, in <module>
+    client = TradingClient(cfg.alpaca_key, cfg.alpaca_secret, paper=cfg.use_paper)
+                           ^^^^^^^^^^^^^^
+AttributeError: 'Config' object has no attribute 'alpaca_key'

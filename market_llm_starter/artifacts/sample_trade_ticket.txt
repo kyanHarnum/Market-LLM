@@ -1,0 +1,15 @@
+TRADE TICKET
+Symbol: NVDA
+Action: SELL
+Entry:  182.18
+Size:   -7 shares
+
+Thesis: SMA20 > SMA100 indicates an uptrend. RSI in [45,65] suggests momentum without overbought extremes.
+ATR% above threshold implies sufficient movement for risk-adjusted opportunity.
+
+Risk:
+- Volatility-based stop at ~1 ATR from entry.
+- Per-trade risk capped at 1.0% of equity.
+- Daily slippage/fees modeled in backtest.
+
+Notes: This is rules-based and auditable. Consider position overlap and earnings dates before execution.

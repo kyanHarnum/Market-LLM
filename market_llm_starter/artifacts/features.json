@@ -1,0 +1,14 @@
+{
+  "feature_cols": [
+    "SMA20",
+    "SMA100",
+    "RSI14",
+    "ATR14",
+    "ATR_pct",
+    "ret_1",
+    "ret_2",
+    "ret_3",
+    "ret_4",
+    "ret_5"
+  ]
+}
